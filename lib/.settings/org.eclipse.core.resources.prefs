@@ -1,0 +1,10 @@
+eclipse.preferences.version=1
+encoding//src/main/java/com/lobo/interfaz/gestion/web/ws/DatosCitaMedicaDto.java=UTF-8
+encoding//src/main/java/com/lobo/interfaz/gestion/web/ws/DatosEspMedicaDto.java=UTF-8
+encoding//src/main/java/com/lobo/interfaz/gestion/web/ws/DatosProfAtencionDto.java=UTF-8
+encoding//src/main/java/com/lobo/interfaz/gestion/web/ws/DatosProgHorarioDto.java=UTF-8
+encoding//src/main/java/com/lobo/interfaz/gestion/web/ws/DatosQuirofanoDto.java=UTF-8
+encoding//src/main/java/com/lobo/interfaz/gestion/web/ws/ServiceIapp_v2.java=UTF-8
+encoding//src/main/java/com/lobo/interfaz/gestion/web/ws/ServiceIapp_v2PortBindingStub.java=UTF-8
+encoding//src/main/java/com/lobo/interfaz/gestion/web/ws/ServiceIapp_v2Service.java=UTF-8
+encoding//src/main/java/com/lobo/interfaz/gestion/web/ws/ServiceIapp_v2ServiceLocator.java=UTF-8
